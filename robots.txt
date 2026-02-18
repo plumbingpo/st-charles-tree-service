@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stcharlestreeco.com/sitemap.xml
